@@ -1,0 +1,5 @@
+[user]
+	name = mkelvers
+	email = mikkelelvers@outlook.com
+[pull]
+	rebase = true
