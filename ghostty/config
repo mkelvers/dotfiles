@@ -1,6 +1,29 @@
 font-family = "Fira Code Medium"
 window-theme = dark
-theme = TokyoNight Night
+# theme = TokyoNight Night
+# theme = Catppuccin Mocha
+background = #0b0003
+foreground = #ede7f6
+cursor-color = #f5eaff
+selection-background = #3a1830
+selection-foreground = #f5eefc
+
+palette = 0=#1a0b10
+palette = 1=#c65b70
+palette = 2=#9ac89f
+palette = 3=#f5c16c
+palette = 4=#91b7ff
+palette = 5=#c7a6ff
+palette = 6=#9fd7ff
+palette = 7=#f5eefc
+palette = 8=#3a2834
+palette = 9=#e4778e
+palette = 10=#b7dfba
+palette = 11=#ffd98a
+palette = 12=#abc8ff
+palette = 13=#d8bdff
+palette = 14=#bce6ff
+palette = 15=#ffffff
 macos-titlebar-style = tabs
 macos-titlebar-proxy-icon = hidden
 shell-integration-features = no-title
