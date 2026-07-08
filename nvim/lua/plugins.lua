@@ -1,37 +1,36 @@
 return {
-  -- {
-  --   "rose-pine/neovim",
-  --   name = "rose-pine",
-  --   lazy = false,
-  --   priority = 1000,
-  --   opts = {
-  --     styles = {
-  --       transparency = true,
-  --     },
-  --   },
-  --   config = function(_, opts)
-  --     require("rose-pine").setup(opts)
-  --     vim.cmd.colorscheme("rose-pine")
-  --   end,
-  -- },
-  -- Set the colorscheme explicitly.
   {
-    "folke/tokyonight.nvim",
+    "rose-pine/neovim",
+    name = "rose-pine",
     lazy = false,
     priority = 1000,
     opts = {
-      style = "storm",
-      transparent = true,
       styles = {
-        sidebars = "transparent",
-        floats = "transparent",
+        transparency = true,
       },
     },
     config = function(_, opts)
-      require("tokyonight").setup(opts)
-      vim.cmd.colorscheme("tokyonight-storm")
+      require("rose-pine").setup(opts)
+      vim.cmd.colorscheme("rose-pine")
     end,
   },
+  -- {
+  --   "folke/tokyonight.nvim",
+  --   lazy = false,
+  --   priority = 1000,
+  --   opts = {
+  --     style = "storm",
+  --     transparent = true,
+  --     styles = {
+  --       sidebars = "transparent",
+  --       floats = "transparent",
+  --     },
+  --   },
+  --   config = function(_, opts)
+  --     require("tokyonight").setup(opts)
+  --     vim.cmd.colorscheme("tokyonight-storm")
+  --   end,
+  -- },
 
   -- Remove UI extras while keeping picker and explorer.
   {
