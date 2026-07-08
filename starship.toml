@@ -2,18 +2,18 @@ add_newline = true
 format = "$directory$git_branch$character"
 
 [directory]
-style = "fg:#7aa2f7"
+style = "fg:#c7a6ff"
 format = "[$path]($style) "
 truncation_length = 3
 truncate_to_repo = false
 
 [git_branch]
-style = "fg:#7aa2f7"
+style = "fg:#c7a6ff"
 format = 'git:[(\($branch\))]($style) '
 symbol = ""
 
 [character]
-success_symbol = "[❯](fg:#7aa2f7)"
+success_symbol = "[❯](fg:#c7a6ff)"
 error_symbol = "[❯](fg:#f7768e)"
 
 [git_status]
