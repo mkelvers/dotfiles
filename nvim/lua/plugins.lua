@@ -1,36 +1,36 @@
 return {
-  {
-    "rose-pine/neovim",
-    name = "rose-pine",
-    lazy = false,
-    priority = 1000,
-    opts = {
-      styles = {
-        transparency = true,
-      },
-    },
-    config = function(_, opts)
-      require("rose-pine").setup(opts)
-      vim.cmd.colorscheme("rose-pine")
-    end,
-  },
   -- {
-  --   "folke/tokyonight.nvim",
+  --   "rose-pine/neovim",
+  --   name = "rose-pine",
   --   lazy = false,
   --   priority = 1000,
   --   opts = {
-  --     style = "storm",
-  --     transparent = true,
   --     styles = {
-  --       sidebars = "transparent",
-  --       floats = "transparent",
+  --       transparency = true,
   --     },
   --   },
   --   config = function(_, opts)
-  --     require("tokyonight").setup(opts)
-  --     vim.cmd.colorscheme("tokyonight-storm")
+  --     require("rose-pine").setup(opts)
+  --     vim.cmd.colorscheme("rose-pine")
   --   end,
   -- },
+  {
+    "folke/tokyonight.nvim",
+    lazy = false,
+    priority = 1000,
+    opts = {
+      style = "night",
+      transparent = true,
+      styles = {
+        sidebars = "transparent",
+        floats = "transparent",
+      },
+    },
+    config = function(_, opts)
+      require("tokyonight").setup(opts)
+      vim.cmd.colorscheme("tokyonight-night")
+    end,
+  },
 
   -- Remove UI extras while keeping picker and explorer.
   {
@@ -185,56 +185,97 @@ return {
   -- Keep the statusline minimal.
   {
     "nvim-lualine/lualine.nvim",
-    opts = {
-      options = {
-        component_separators = "",
-        section_separators = "",
-        globalstatus = true,
-      },
-      sections = {
-        lualine_a = {
-          "mode",
+    opts = function(_, _)
+      local colors = {
+        bg = "#1a1b26",
+        fg = "#c0caf5",
+        blue = "#7aa2f7",
+        cyan = "#7dcfff",
+        green = "#9ece6a",
+        red = "#f7768e",
+        yellow = "#e0af68",
+        purple = "#bb9af7",
+        muted = "#565f89",
+        dim = "#414868",
+      }
+
+      local theme = {
+        normal = {
+          a = { fg = colors.bg, bg = colors.blue, gui = "bold" },
+          b = { fg = colors.fg, bg = colors.dim },
+          c = { fg = colors.fg, bg = colors.bg },
         },
-        lualine_b = {
-          {
-            "filename",
-            path = 1,
-            symbols = {
-              modified = " [+]",
-              readonly = " [-]",
-              unnamed = "[No Name]",
-              newfile = "[New]",
+        insert = {
+          a = { fg = colors.bg, bg = colors.green, gui = "bold" },
+        },
+        visual = {
+          a = { fg = colors.bg, bg = colors.purple, gui = "bold" },
+        },
+        replace = {
+          a = { fg = colors.bg, bg = colors.red, gui = "bold" },
+        },
+        command = {
+          a = { fg = colors.bg, bg = colors.yellow, gui = "bold" },
+        },
+        inactive = {
+          a = { fg = colors.muted, bg = colors.bg },
+          b = { fg = colors.muted, bg = colors.bg },
+          c = { fg = colors.muted, bg = colors.bg },
+        },
+      }
+
+      return {
+        options = {
+          component_separators = "",
+          section_separators = "",
+          globalstatus = true,
+          theme = theme,
+        },
+        sections = {
+          lualine_a = {
+            "mode",
+          },
+          lualine_b = {
+            {
+              "filename",
+              path = 1,
+              symbols = {
+                modified = " [+]",
+                readonly = " [-]",
+                unnamed = "[No Name]",
+                newfile = "[New]",
+              },
             },
           },
-        },
-        lualine_c = {},
-        lualine_x = {
-          {
-            "encoding",
-            fmt = string.upper,
+          lualine_c = {},
+          lualine_x = {
+            {
+              "encoding",
+              fmt = string.upper,
+            },
+          },
+          lualine_y = {},
+          lualine_z = {
+            "location",
           },
         },
-        lualine_y = {},
-        lualine_z = {
-          "location",
-        },
-      },
-      inactive_sections = {
-        lualine_a = {},
-        lualine_b = {
-          {
-            "filename",
-            path = 1,
+        inactive_sections = {
+          lualine_a = {},
+          lualine_b = {
+            {
+              "filename",
+              path = 1,
+            },
           },
+          lualine_c = {},
+          lualine_x = {
+            "location",
+          },
+          lualine_y = {},
+          lualine_z = {},
         },
-        lualine_c = {},
-        lualine_x = {
-          "location",
-        },
-        lualine_y = {},
-        lualine_z = {},
-      },
-    },
+      }
+    end,
   },
 
   -- Add schemas for jsonls.
