@@ -1,0 +1,170 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "document_symbols": "on",
+  "global_lsp_settings": {
+    "button": false
+  },
+  "status_bar": {
+    "cursor_position_button": false,
+    "active_language_button": false
+  },
+  "proxy": "",
+  "disable_ai": true,
+  "terminal": {
+    "button": false,
+    "flexible": false,
+    "show_count_badge": false
+  },
+  "zoomed_padding": true,
+  "use_system_window_tabs": false,
+  "centered_layout": {
+    "left_padding": 0.2
+  },
+  "bottom_dock_layout": "contained",
+  "preview_tabs": {
+    "enable_preview_file_from_code_navigation": true,
+    "enable_preview_from_project_panel": true,
+    "enabled": true
+  },
+  "tabs": {
+    "git_status": false
+  },
+  "tab_bar": {
+    "show_nav_history_buttons": false,
+    "show_tab_bar_buttons": false,
+    "show": true
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_user_picture": false,
+    "show_onboarding_banner": false,
+    "show_user_menu": false,
+    "show_sign_in": false,
+    "show_project_items": false,
+    "show_branch_name": false,
+    "show_branch_status_icon": false
+  },
+  "file_finder": {
+    "file_icons": false
+  },
+  "use_smartcase_search": true,
+  "prettier": {
+    "parser": "",
+    "allowed": false
+  },
+  "icon_theme": {
+    "mode": "light",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme"
+  },
+  "project_panel": {
+    "button": false,
+    "sort_order": "default",
+    "sort_mode": "directories_first",
+    "hide_hidden": false,
+    "hide_root": true,
+    "sticky_scroll": false,
+    "git_status_indicator": false,
+    "diagnostic_badges": false,
+    "bold_folder_labels": false,
+    "starts_open": true,
+    "auto_reveal_entries": false,
+    "indent_size": 20.0,
+    "git_status": true,
+    "file_icons": true,
+    "entry_spacing": "comfortable",
+    "hide_gitignore": false,
+    "folder_icons": false,
+    "dock": "left",
+  },
+  "git_panel": {
+    "show_count_badge": false,
+    "collapse_untracked_diff": false,
+    "tree_view": true,
+    "file_icons": true,
+    "folder_icons": false,
+    "fallback_branch_name": "main",
+    "button": false
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "outline_panel": {
+    "auto_fold_dirs": true,
+    "auto_reveal_entries": true,
+    "git_status": false,
+    "folder_icons": false,
+    "file_icons": false,
+    "button": false
+  },
+  "debugger": {
+    "button": false
+  },
+  "search": {
+    "include_ignored": false,
+    "button": false
+  },
+  "diagnostics": {
+    "button": false
+  },
+  "languages": {
+    "Vue.js": {
+      "language_servers": ["vue-language-server", "vtsls", "tailwindcss-language-server"]
+    },
+    "CSS": {
+      "language_servers": [
+        "tailwindcss-intellisense-css",
+        "!vscode-css-language-server",
+        "..."
+      ]
+    }
+  },
+  "lsp": {
+    "vue-language-server": {
+      "initialization_options": {
+        "typescript": {
+          "tsdk": "node_modules/typescript/lib"
+        }
+      }
+    },
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "tsdk": "node_modules/typescript/lib"
+        }
+      }
+    },
+    "tailwindcss-language-server": {
+      "settings": {
+        "classFunctions": ["cva", "cx", "clsx", "cn"],
+        "experimental": {
+          "classRegex": ["[cls|className]\\s\\:\\=\\s\"([^\"]*)\""]
+        }
+      }
+    }
+  },
+  "agent": {
+    "single_file_review": false,
+    "button": false,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "GitHub Light Colorblind",
+    "dark": "Tokyo Night",
+  },
+}
