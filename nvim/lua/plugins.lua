@@ -286,6 +286,17 @@ return {
   },
 
   {
+    "nvim-treesitter/nvim-treesitter",
+    opts = function(_, opts)
+      opts.ensure_installed = opts.ensure_installed or {}
+      vim.list_extend(opts.ensure_installed, {
+        "vue",
+        "css",
+      })
+    end,
+  },
+
+  {
     "neovim/nvim-lspconfig",
     opts = function(_, opts)
       opts.inlay_hints = {
@@ -307,6 +318,35 @@ return {
           },
         },
       }
+
+      opts.servers.vtsls = vim.tbl_deep_extend("force", opts.servers.vtsls or {}, {
+        filetypes = {
+          "javascript",
+          "javascriptreact",
+          "javascript.jsx",
+          "typescript",
+          "typescriptreact",
+          "typescript.tsx",
+          "vue",
+        },
+        settings = {
+          vtsls = {
+            tsserver = {
+              globalPlugins = {
+                {
+                  name = "@vue/typescript-plugin",
+                  location = LazyVim.get_pkg_path("vue-language-server", "/node_modules/@vue/language-server"),
+                  languages = { "vue" },
+                  configNamespace = "typescript",
+                  enableForWorkspaceTypeScriptVersions = true,
+                },
+              },
+            },
+          },
+        },
+      })
+
+      opts.servers.vue_ls = vim.tbl_deep_extend("force", opts.servers.vue_ls or {}, {})
     end,
   },
 
@@ -316,6 +356,8 @@ return {
       opts.ensure_installed = opts.ensure_installed or {}
       vim.list_extend(opts.ensure_installed, {
         "jsonls",
+        "vue_ls",
+        "vtsls",
       })
     end,
   },
