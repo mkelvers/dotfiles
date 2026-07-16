@@ -6,6 +6,6 @@ macos-titlebar-proxy-icon = hidden
 shell-integration-features = no-title
 macos-option-as-alt = false
 confirm-close-surface = false
-background-opacity = 0.75
+# background-opacity = 0.75
 background-opacity-cells = true
 background-blur = 40
