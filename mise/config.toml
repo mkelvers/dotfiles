@@ -20,3 +20,4 @@ elixir-ls = { version = "latest", symlink_bins = "true" }
 ruby = "latest"
 postgres = "latest"
 rust = "latest"
+prettier = "latest"
