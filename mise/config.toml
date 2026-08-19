@@ -2,7 +2,6 @@
 bun = "latest"
 docker-cli = "latest"
 erlang = "latest"
-eza = "latest"
 fzf = "latest"
 gh = "latest"
 go = "latest"
