@@ -1,47 +1,33 @@
 return {
-	{
-		"folke/tokyonight.nvim",
-		name = "tokyonight",
-		priority = 1000,
-		config = function(_, opts)
-			local function set_markdown_strikethrough()
-				for _, group in ipairs({
-					"@markup.strikethrough",
-					"@markup.strikethrough.markdown",
-					"markdownStrike",
-					"htmlStrike",
-				}) do
-					vim.api.nvim_set_hl(0, group, { strikethrough = true })
-				end
-			end
+  {
+    "folke/persistence.nvim",
+    event = "VimEnter",
+    opts = {
+      need = 1,
+      branch = true,
+    },
+    config = function(_, opts)
+      require("persistence").setup(opts)
 
-			require("tokyonight").setup({
-				transparent = true,
-			})
+      -- Bare `nvim` in a project reopens its last layout and buffers.
+      if vim.fn.argc() == 0 and vim.fn.getcwd() ~= vim.env.HOME then
+        vim.schedule(function()
+          require("persistence").load()
+        end)
+      end
+    end,
+  },
 
-			vim.api.nvim_create_autocmd("ColorScheme", {
-				callback = set_markdown_strikethrough,
-			})
-
-			vim.cmd([[colorscheme tokyonight-night]])
-			set_markdown_strikethrough()
-		end,
-	},
-	{
-		"catppuccin/nvim",
-		name = "catppuccin",
-		priority = 1000,
-	},
-	{
-		"rose-pine/neovim",
-		name = "rose-pine",
-		priority = 1000,
-	},
-
-  -- Remove UI extras while keeping picker and explorer.
+  -- Keep Snacks for finding, grep, and the filesystem sidebar.
   {
     "folke/snacks.nvim",
     opts = {
+      indent = {
+        enabled = false,
+      },
+      scope = {
+        enabled = false,
+      },
       dashboard = {
         enabled = false,
       },
@@ -50,6 +36,12 @@ return {
       },
       picker = {
         icons = {
+          files = {
+            enabled = false,
+          },
+          git = {
+            enabled = false,
+          },
           tree = {
             vertical = "  ",
             middle = "  ",
@@ -62,12 +54,9 @@ return {
             layout = {
               preset = "sidebar",
               preview = false,
-              hidden = {
-                "input",
-              },
+              hidden = { "input" },
             },
             actions = {
-              -- Toggle hidden and ignored files together.
               toggle_hidden_all = function(picker)
                 local show = not picker.opts.hidden
                 picker.opts.hidden = show
@@ -193,22 +182,21 @@ return {
     "nvim-lualine/lualine.nvim",
     opts = function(_, _)
       local colors = {
-        bg = "#1a1b26",
-        fg = "#c0caf5",
-        blue = "#7aa2f7",
-        cyan = "#7dcfff",
-        green = "#9ece6a",
-        red = "#f7768e",
-        yellow = "#e0af68",
-        purple = "#bb9af7",
-        muted = "#565f89",
-        dim = "#414868",
+        bg = "#300a24",
+        panel = "#431536",
+        fg = "#eeeeec",
+        cyan = "#34e2e2",
+        green = "#8ae234",
+        red = "#ef2929",
+        yellow = "#fce94f",
+        purple = "#ad7fa8",
+        muted = "#8f8f8f",
       }
 
       local theme = {
         normal = {
-          a = { fg = colors.bg, bg = colors.blue, gui = "bold" },
-          b = { fg = colors.fg, bg = colors.dim },
+          a = { fg = colors.bg, bg = colors.cyan, gui = "bold" },
+          b = { fg = colors.fg, bg = colors.panel },
           c = { fg = colors.fg, bg = colors.bg },
         },
         insert = {
@@ -238,9 +226,7 @@ return {
           theme = theme,
         },
         sections = {
-          lualine_a = {
-            "mode",
-          },
+          lualine_a = { "mode" },
           lualine_b = {
             {
               "filename",
@@ -254,29 +240,15 @@ return {
             },
           },
           lualine_c = {},
-          lualine_x = {
-            {
-              "encoding",
-              fmt = string.upper,
-            },
-          },
+          lualine_x = {},
           lualine_y = {},
-          lualine_z = {
-            "location",
-          },
+          lualine_z = { "location" },
         },
         inactive_sections = {
           lualine_a = {},
-          lualine_b = {
-            {
-              "filename",
-              path = 1,
-            },
-          },
+          lualine_b = { "filename" },
           lualine_c = {},
-          lualine_x = {
-            "location",
-          },
+          lualine_x = {},
           lualine_y = {},
           lualine_z = {},
         },
