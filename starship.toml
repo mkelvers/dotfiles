@@ -1,20 +1,25 @@
-add_newline = true
-format = "$directory$git_branch$character"
+add_newline = false
+format = '$username$hostname$directory$character'
+
+[username]
+show_always = true
+format = '[$user](fg:#43CA33)'
+
+[hostname]
+ssh_only = false
+format = '[@$hostname](fg:#43CA33):'
 
 [directory]
-style = "fg:#7aa2f7"
-format = "[$path]($style) "
-truncation_length = 3
+format = '[$path](fg:#5E84E0)'
+truncation_length = 0
 truncate_to_repo = false
 
-[git_branch]
-style = "fg:#7aa2f7"
-format = 'git:[(\($branch\))]($style) '
-symbol = ""
-
 [character]
-success_symbol = "[❯](fg:#7aa2f7)"
-error_symbol = "[❯](fg:#f7768e)"
+success_symbol = '[\$](fg:#eeeeec)'
+error_symbol = '[\$](fg:#eeeeec)'
+
+[git_branch]
+disabled = true
 
 [git_status]
 disabled = true
