@@ -4,3 +4,17 @@
 
 vim.opt.relativenumber = true
 vim.opt.commentstring = "# %s"
+vim.g.miniindentscope_disable = true
+
+vim.opt.termguicolors = true
+vim.opt.laststatus = 3
+vim.opt.scrolloff = 6
+vim.opt.sidescrolloff = 8
+vim.opt.splitbelow = true
+vim.opt.splitright = true
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
+vim.opt.undofile = true
+vim.opt.updatetime = 250
+vim.opt.timeoutlen = 400
+vim.cmd.colorscheme("y2k")
