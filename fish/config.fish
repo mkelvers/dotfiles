@@ -15,8 +15,4 @@ if status is-interactive
         starship init fish | source
     end
 
-    if not set -q TMUX; and test "$TERM" != dumb; and command -q tmux
-        set -l tmux_config "$HOME/.config/tmux.conf"
-        tmux -f $tmux_config has-session 2>/dev/null; and exec tmux -f $tmux_config attach-session; or exec tmux -f $tmux_config new-session -s main
-    end
 end
