@@ -1,23 +1,4 @@
 return {
-  {
-    "folke/persistence.nvim",
-    event = "VimEnter",
-    opts = {
-      need = 1,
-      branch = true,
-    },
-    config = function(_, opts)
-      require("persistence").setup(opts)
-
-      -- Bare `nvim` in a project reopens its last layout and buffers.
-      if vim.fn.argc() == 0 and vim.fn.getcwd() ~= vim.env.HOME then
-        vim.schedule(function()
-          require("persistence").load()
-        end)
-      end
-    end,
-  },
-
   -- Keep Snacks for finding, grep, and the filesystem sidebar.
   {
     "folke/snacks.nvim",
