@@ -1,21 +1,23 @@
 function proj --description 'Fuzzy-select a project and open Neovim'
-    set -l git_dirs (fd --hidden --follow --type d \
-        --exclude node_modules --exclude .turbo \
-        '^\.git$' "$HOME/repos" 2>/dev/null)
     set -l projects
-    for git_dir in $git_dirs
-        set -a projects (string replace --regex '/\.git$' "" "$git_dir")
-    end
-    for project in (fd --hidden --type d --max-depth 1 \
-        --exclude .git --exclude node_modules . "$HOME/repos" 2>/dev/null)
-        if test -f "$project/package.json" \
-            -o -f "$project/Cargo.toml" \
-            -o -f "$project/go.mod" \
-            -o -f "$project/pyproject.toml" \
-            -o -f "$project/mix.exs" \
-            -o -f "$project/Gemfile" \
-            -o -f "$project/Makefile"
-            set -a projects "$project"
+    for entry in (fd --hidden --type d --max-depth 1 \
+        --exclude .git --exclude node_modules --exclude .turbo \
+        . "$HOME/repos" 2>/dev/null)
+        if test -f "$entry/package.json" \
+            -o -f "$entry/Cargo.toml" \
+            -o -f "$entry/go.mod" \
+            -o -f "$entry/pyproject.toml" \
+            -o -f "$entry/mix.exs" \
+            -o -f "$entry/Gemfile" \
+            -o -f "$entry/Makefile" \
+            -o -d "$entry/.git"
+            set -a projects "$entry"
+        else
+            for child in (fd --hidden --type d --max-depth 1 \
+                --exclude .git --exclude node_modules --exclude .turbo \
+                . "$entry" 2>/dev/null)
+                set -a projects "$child"
+            end
         end
     end
     set -l names
