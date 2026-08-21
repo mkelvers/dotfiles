@@ -19,8 +19,3 @@ vim.keymap.set("n", "<leader>fg", function()
   }) or Snacks.picker.grep(project_picker)
 end, { desc = "Grep Files (git + untracked)" })
 
-vim.keymap.set("n", "<leader>fr", function()
-  require("remove").run()
-end, {
-  desc = "Find and remove across project",
-})
