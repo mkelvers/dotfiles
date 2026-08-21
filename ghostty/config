@@ -8,10 +8,17 @@ cursor-style-blink = true
 cursor-color = #eeeeec
 cursor-text = #300a24
 shell-integration-features = no-cursor
-macos-titlebar-style = hidden
+macos-titlebar-style = tabs
 confirm-close-surface = false
 background-opacity = 0.85
 background-blur-radius = 10
+
+# Tab management
+keybind = cmd+t=new_tab
+keybind = cmd+w=close_surface
+keybind = cmd+shift+w=close_tab
+keybind = cmd+shift+physical:left_bracket=previous_tab
+keybind = cmd+shift+physical:right_bracket=next_tab
 
 window-padding-x = 12
 window-padding-y = 12
