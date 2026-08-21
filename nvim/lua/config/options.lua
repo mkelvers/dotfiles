@@ -6,8 +6,18 @@ vim.opt.relativenumber = true
 vim.opt.commentstring = "# %s"
 vim.g.miniindentscope_disable = true
 vim.g.lazyvim_ts_lsp = "vtsls"
+vim.opt.expandtab = true
+vim.opt.shiftwidth = 4
+vim.opt.softtabstop = 4
+vim.opt.tabstop = 4
 
 vim.opt.termguicolors = true
+-- Wrap long lines visually without inserting newlines into the file.
+vim.opt.wrap = true
+vim.opt.linebreak = true
+vim.opt.breakindent = true
+vim.opt.breakindentopt = "shift:2"
+vim.opt.showbreak = "  "
 vim.opt.laststatus = 3
 vim.opt.scrolloff = 6
 vim.opt.sidescrolloff = 8
