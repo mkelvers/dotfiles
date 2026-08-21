@@ -5,6 +5,7 @@
 vim.opt.relativenumber = true
 vim.opt.commentstring = "# %s"
 vim.g.miniindentscope_disable = true
+vim.g.lazyvim_ts_lsp = "vtsls"
 
 vim.opt.termguicolors = true
 vim.opt.laststatus = 3

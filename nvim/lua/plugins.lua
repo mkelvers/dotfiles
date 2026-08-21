@@ -263,6 +263,10 @@ return {
       }
 
       opts.servers = opts.servers or {}
+      -- Use vtsls; tsgo requires a workspace TypeScript installation.
+      for _, server in ipairs({ "tsserver", "ts_ls", "tsgo" }) do
+        opts.servers[server] = { enabled = false }
+      end
       opts.servers.jsonls = {
         filetypes = {
           "json",
@@ -279,6 +283,7 @@ return {
       }
 
       opts.servers.vtsls = vim.tbl_deep_extend("force", opts.servers.vtsls or {}, {
+        enabled = true,
         filetypes = {
           "javascript",
           "javascriptreact",
@@ -289,6 +294,9 @@ return {
           "vue",
         },
         settings = {
+          typescript = {
+            tsdk = vim.fn.stdpath("data") .. "/mason/packages/typescript-language-server/node_modules/typescript/lib",
+          },
           vtsls = {
             tsserver = {
               globalPlugins = {
