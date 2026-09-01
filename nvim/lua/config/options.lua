@@ -28,4 +28,4 @@ vim.opt.smartcase = true
 vim.opt.undofile = true
 vim.opt.updatetime = 250
 vim.opt.timeoutlen = 400
-vim.cmd.colorscheme("y2k")
+vim.cmd.colorscheme("codex-dark")

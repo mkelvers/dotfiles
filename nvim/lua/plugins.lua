@@ -163,15 +163,15 @@ return {
     "nvim-lualine/lualine.nvim",
     opts = function(_, _)
       local colors = {
-        bg = "#300a24",
-        panel = "#431536",
-        fg = "#eeeeec",
-        cyan = "#34e2e2",
-        green = "#8ae234",
-        red = "#ef2929",
-        yellow = "#fce94f",
-        purple = "#ad7fa8",
-        muted = "#8f8f8f",
+        bg = "#0f0f14",
+        panel = "#1a1b26",
+        fg = "#d8d8de",
+        cyan = "#7dcfff",
+        green = "#9ece6a",
+        red = "#f7768e",
+        yellow = "#e0af68",
+        purple = "#bb9af7",
+        muted = "#8b8d9e",
       }
 
       local theme = {
