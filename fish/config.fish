@@ -12,3 +12,6 @@ if status is-interactive
     end
 
 end
+
+# Start pi in a persistent tmux session
+alias pit='tmux new-session -A -s pi pi'
