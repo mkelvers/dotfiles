@@ -3,3 +3,5 @@
 	email = mikkelelvers@outlook.com
 [pull]
 	rebase = true
+[credential]
+	helper = osxkeychain
