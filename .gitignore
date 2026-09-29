@@ -3,3 +3,12 @@
 *.swp
 *.swo
 spicetify/
+# generated / machine-specific fish state
+fish/completions/
+fish/fish_variables
+# local CLI credentials — never commit
+anthropic/
+context7/
+zed/
+wallpapers/
+git/gh/hosts.yml
