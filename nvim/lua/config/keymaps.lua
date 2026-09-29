@@ -5,6 +5,10 @@
 local project_pathspec = { ".", ":!node_modules", ":!.git" }
 local project_picker = { hidden = true, exclude = { "node_modules", ".git" } }
 
+-- Move by file lines instead of visual rows when long lines wrap.
+vim.keymap.set({ "n", "x" }, "j", "j", { desc = "Down" })
+vim.keymap.set({ "n", "x" }, "k", "k", { desc = "Up" })
+
 -- Include untracked files in git pickers.
 vim.keymap.set("n", "<leader>ff", function()
   local root = Snacks.git.get_root()
@@ -18,4 +22,3 @@ vim.keymap.set("n", "<leader>fg", function()
     pathspec = project_pathspec,
   }) or Snacks.picker.grep(project_picker)
 end, { desc = "Grep Files (git + untracked)" })
-

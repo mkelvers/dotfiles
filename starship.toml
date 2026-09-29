@@ -1,25 +1,34 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
 add_newline = false
-format = '$username$hostname$directory$character'
+format = '$directory$git_branch$git_state$git_status$line_break$character'
+palette = 'tokyonight'
 
-[username]
-show_always = true
-format = '[$user](fg:#43CA33)'
-
-[hostname]
-ssh_only = false
-format = '[@$hostname](fg:#43CA33):'
+[palettes.tokyonight]
+text = '#C0CAF5'
+muted = '#9AA5CE'
+blue = '#7AA2F7'
+green = '#9ECE6A'
+red = '#F7768E'
+yellow = '#E0AF68'
 
 [directory]
-format = '[$path](fg:#5E84E0)'
-truncation_length = 0
-truncate_to_repo = false
-
-[character]
-success_symbol = '[\$](fg:#eeeeec)'
-error_symbol = '[\$](fg:#eeeeec)'
+style = 'fg:text'
+format = '[$path]($style)'
 
 [git_branch]
-disabled = true
+style = 'fg:muted'
+format = ' on [$branch]($style)'
+
+[git_state]
+style = 'fg:yellow'
+format = '([$state( $progress_current/$progress_total)]($style))'
 
 [git_status]
-disabled = true
+style = 'fg:blue'
+format = ' [$all_status$ahead_behind]($style)'
+
+[character]
+success_symbol = '[❯](fg:green) '
+error_symbol = '[❯](fg:red) '
+vimcmd_symbol = '[❮](fg:blue) '

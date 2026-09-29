@@ -16,14 +16,19 @@ vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
   spec = {
-    { "LazyVim/LazyVim", import = "lazyvim.plugins", opts = { colorscheme = "codex-dark" } },
+    {
+      "LazyVim/LazyVim",
+      import = "lazyvim.plugins",
+      opts = { colorscheme = "tokyonight-night" },
+    },
+    { "catppuccin/nvim", enabled = false },
     { import = "plugins" },
   },
   defaults = {
     lazy = false,
     version = false,
   },
-  install = { colorscheme = { "codex-dark", "habamax" } },
+  install = { colorscheme = { "tokyonight-night", "habamax" } },
   checker = {
     enabled = true,
     notify = false,

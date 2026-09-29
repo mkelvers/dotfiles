@@ -36,6 +36,11 @@ return {
               preset = "sidebar",
               preview = false,
               hidden = { "input" },
+              layout = {
+                width = 34,
+                min_width = 34,
+                max_width = 40,
+              },
             },
             actions = {
               toggle_hidden_all = function(picker)
@@ -48,6 +53,9 @@ return {
             },
             win = {
               list = {
+                wo = {
+                  wrap = false,
+                },
                 keys = {
                   H = "toggle_hidden_all",
                 },
@@ -162,49 +170,12 @@ return {
   {
     "nvim-lualine/lualine.nvim",
     opts = function(_, _)
-      local colors = {
-        bg = "#0f0f14",
-        panel = "#1a1b26",
-        fg = "#d8d8de",
-        cyan = "#7dcfff",
-        green = "#9ece6a",
-        red = "#f7768e",
-        yellow = "#e0af68",
-        purple = "#bb9af7",
-        muted = "#8b8d9e",
-      }
-
-      local theme = {
-        normal = {
-          a = { fg = colors.bg, bg = colors.cyan, gui = "bold" },
-          b = { fg = colors.fg, bg = colors.panel },
-          c = { fg = colors.fg, bg = colors.bg },
-        },
-        insert = {
-          a = { fg = colors.bg, bg = colors.green, gui = "bold" },
-        },
-        visual = {
-          a = { fg = colors.bg, bg = colors.purple, gui = "bold" },
-        },
-        replace = {
-          a = { fg = colors.bg, bg = colors.red, gui = "bold" },
-        },
-        command = {
-          a = { fg = colors.bg, bg = colors.yellow, gui = "bold" },
-        },
-        inactive = {
-          a = { fg = colors.muted, bg = colors.bg },
-          b = { fg = colors.muted, bg = colors.bg },
-          c = { fg = colors.muted, bg = colors.bg },
-        },
-      }
-
       return {
         options = {
           component_separators = "",
           section_separators = "",
           globalstatus = true,
-          theme = theme,
+          theme = "auto",
         },
         sections = {
           lualine_a = { "mode" },

@@ -1,29 +1,13 @@
-
 font-family = "FiraCode Nerd Font"
-font-size = 14
+font-size = 16
 
-theme = codex-dark
+theme = "TokyoNight Night"
 
 cursor-style = block
-cursor-style-blink = true
-cursor-color = #d8d8de
-cursor-text = #0f0f14
-shell-integration-features = no-cursor
-macos-titlebar-style = native
+cursor-style-blink = false
+shell-integration-features = no-cursor,no-title
+title = " "
 window-theme = dark
-confirm-close-surface = false
-background-opacity = 1.0
-background-blur-radius = 0
-adjust-cell-height = 4%
 
-# Tab management
-keybind = cmd+t=new_tab
-keybind = cmd+w=close_surface
-keybind = cmd+shift+w=close_tab
-keybind = cmd+shift+physical:left_bracket=previous_tab
-keybind = cmd+shift+physical:right_bracket=next_tab
-
-window-padding-x = 16
-window-padding-y = 16
-macos-window-shadow = true
-window-decoration = true
+window-padding-x = 8
+window-padding-y = 8

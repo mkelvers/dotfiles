@@ -12,7 +12,6 @@ vim.opt.softtabstop = 4
 vim.opt.tabstop = 4
 
 vim.opt.termguicolors = true
--- Wrap long lines visually without inserting newlines into the file.
 vim.opt.wrap = true
 vim.opt.linebreak = true
 vim.opt.breakindent = true
@@ -21,6 +20,7 @@ vim.opt.showbreak = "  "
 vim.opt.laststatus = 3
 vim.opt.scrolloff = 6
 vim.opt.sidescrolloff = 8
+vim.opt.sidescroll = 1
 vim.opt.splitbelow = true
 vim.opt.splitright = true
 vim.opt.ignorecase = true
@@ -28,4 +28,3 @@ vim.opt.smartcase = true
 vim.opt.undofile = true
 vim.opt.updatetime = 250
 vim.opt.timeoutlen = 400
-vim.cmd.colorscheme("codex-dark")
