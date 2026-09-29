@@ -18,6 +18,6 @@ elixir = "latest"
 elixir-ls = { version = "latest", symlink_bins = "true" }
 ruby = "latest"
 postgres = "latest"
-rust = "latest"
+rust = "1.98.0"
 prettier = "latest"
 uv = "latest"
