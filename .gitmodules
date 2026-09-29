@@ -1,0 +1,3 @@
+[submodule "opencode/skills/typescript-design"]
+	path = opencode/skills/typescript-design
+	url = git@github.com:soraorg/typescript-design.git
