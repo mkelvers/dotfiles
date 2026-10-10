@@ -19,16 +19,17 @@ require("lazy").setup({
     {
       "LazyVim/LazyVim",
       import = "lazyvim.plugins",
-      opts = { colorscheme = "tokyonight-night" },
+      opts = {
+        colorscheme = "rose-pine-moon",
+      },
     },
-    { "catppuccin/nvim", enabled = false },
     { import = "plugins" },
   },
   defaults = {
     lazy = false,
     version = false,
   },
-  install = { colorscheme = { "tokyonight-night", "habamax" } },
+  install = { colorscheme = { "rose-pine-moon", "habamax" } },
   checker = {
     enabled = true,
     notify = false,
