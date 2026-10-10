@@ -17,3 +17,6 @@ end
 alias pit='tmux new-session -A -s pi pi'
 
 fish_add_path /Users/mkelvers/.spicetify
+# >>> rexa-db terminal command >>>
+fish_add_path $HOME/.local/bin
+# <<< rexa-db terminal command <<<
