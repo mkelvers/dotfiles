@@ -6,13 +6,12 @@ vim.opt.relativenumber = true
 vim.opt.commentstring = "# %s"
 vim.g.miniindentscope_disable = true
 vim.g.lazyvim_ts_lsp = "vtsls"
-vim.opt.expandtab = true
-vim.opt.shiftwidth = 4
-vim.opt.softtabstop = 4
-vim.opt.tabstop = 4
+vim.g.editorconfig = true
+vim.opt.list = false
 
 vim.opt.termguicolors = true
 vim.opt.wrap = true
+vim.opt.spell = false
 vim.opt.linebreak = true
 vim.opt.breakindent = true
 vim.opt.breakindentopt = "shift:2"
