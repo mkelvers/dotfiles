@@ -49,7 +49,7 @@ Never present raw analyzer output as a final diagnosis.
 
 ## 3. Inspect semantics and architecture
 
-Read [audit-principles.md](audit-principles.md) before applying named design principles.
+Apply the principles in `SKILL.md` (SOLID, DRY, YAGNI, KISS) as questions, not rules.
 
 For every serious candidate:
 
