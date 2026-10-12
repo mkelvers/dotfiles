@@ -69,27 +69,6 @@ This does not mean every object requires five lines.
 
 Use structure where structure helps communicate meaning.
 
-## Fallback expressions
-
-Do not use `??` as a general-purpose way to hide missing values.
-
-Avoid:
-
-```ts
-const limit = options.limit ?? 20;
-```
-
-when configuration parsing should own the default.
-
-Prefer applying defaults once when configuration enters the system.
-
-For example, use a schema or explicit normalization step.
-
-Then downstream code receives a fully established configuration.
-
-This keeps fallback semantics centralized instead of scattered throughout
-business logic.
-
 ## Naming
 
 Names should describe domain concepts.

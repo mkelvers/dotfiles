@@ -91,3 +91,11 @@ when the error representation should already guarantee a message.
 
 Establish invariants earlier rather than compensating throughout the
 codebase.
+
+Apply defaults once, where they belong: a schema, configuration parsing, or domain construction.
+
+```ts
+const limit = options.limit ?? 20;
+```
+
+belongs in config parsing, not in business logic that reads `options.limit`.
