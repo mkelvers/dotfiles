@@ -4,14 +4,7 @@ Research, then judge. The user may not know whether an idea is worth the time, o
 
 This is not an interview. Do the homework, then give a verdict.
 
-## When to run
-
-- The user asks whether something is worth doing, checking out, or implementing.
-- The user asks for a topic, library, or API to be researched.
-- The user proposes a rewrite, a new dependency, an architecture or schema change, a migration, a new abstraction, or a feature that touches many files.
-- A smaller suggestion fights the architecture, duplicates something in the repo, or patches a symptom instead of the cause. Don't just implement it because it was asked.
-
-Skip it for small, local, easily reversed edits that fit the design.
+A suggestion that fights the architecture, duplicates something in the repo, or patches a symptom instead of the cause also comes here. Don't implement it just because it was asked. Skip for small, local, easily reversed edits that fit the design.
 
 ## Process
 
