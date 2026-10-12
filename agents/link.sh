@@ -17,7 +17,6 @@ skills() { # dir skill...
 skills ~/.claude/skills architecture diagnosing-bugs git playwright-cli typescript unslop workflow
 
 skills ~/.codex/skills architecture diagnosing-bugs git playwright-cli typescript unslop workflow
-skills ~/.codex/skills openai/openai-docs
 
 skills ~/.config/opencode/skills git typescript
 
