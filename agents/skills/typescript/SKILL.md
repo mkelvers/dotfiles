@@ -46,6 +46,7 @@ Read the one that matches the work. Each holds the detail and examples for its r
 | TSDoc | [documentation.md](references/documentation.md) |
 | Throwing, causes, result types, defaults | [errors-and-results.md](references/errors-and-results.md) |
 | Naming, formatting, file ownership | [style-and-formatting.md](references/style-and-formatting.md) |
+| Reviewing a diff | [review.md](references/review.md) |
 | Auditing or cleaning up an existing repo | [audit.md](references/audit.md), then [audit-tooling.md](references/audit-tooling.md) as needed |
 
-To review TypeScript, apply the rules above. Ask last: would someone reading only the public types and docs know how to use this, and is any part here only because it looked like good architecture?
+Before finishing, ask: would someone reading only the public types and docs know how to use this, and is any part here only because it looked like good architecture?
