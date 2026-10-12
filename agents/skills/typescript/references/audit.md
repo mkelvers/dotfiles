@@ -9,9 +9,7 @@ Read and apply these skills when their concern arises:
 
 - `architecture`: judge module depth, seams, locality, leverage, and testability, and survey architectural candidates when the user wants discovery before implementation.
 - `diagnosing-bugs`: reproduce and instrument intricate bugs or performance regressions.
-- `tdd`: preserve behavior through red-green-refactor at a trustworthy seam.
 - `code-review`: review the resulting diff against repository standards and the requested scope.
-- `nodejs-core`: use only for Node core, V8, libuv, native-addon, GC, event-loop, or engine-level problems.
 
 Do not invoke every skill mechanically. Select the smallest set that matches the evidence.
 
