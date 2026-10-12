@@ -1,22 +1,30 @@
 ---
 name: git
-description: "Apply to every request that mentions Git, commits, staging, repository changes, or history. Group complete-file changes into clean lowercase conventional commits without hunk staging or branch operations."
+description: "Use only when the user asks to commit, stage, or inspect Git history. Commits fast with lowercase conventional titles, no branch operations."
 ---
 
 # Git
 
-Apply this skill whenever Git is part of the request. Mentioning Git does not by itself authorize a commit; commit only when the user asks for one or the requested workflow clearly includes it.
+Commit only when the user asks. Never amend, push, branch, merge, or open a PR unless asked. Never use `reset`, `restore`, `checkout`, `clean`, `stash`, or `git add -p`.
 
-Inspect `git status` and the relevant diff before changing Git state. Group files by logical change and stage explicit complete-file paths. Never use hunk staging, `git add -p`, checkout, restore, reset, clean, stash, or any operation that discards or rewrites work. Preserve unrelated changes. If one file contains inseparable logical changes, keep it whole and explain the grouping rather than splitting it.
+## Speed
 
-Use one-line Conventional Commits with a minimal lowercase imperative title and no body:
+Run `git status --short` once. Do not read full diffs. Use `git diff --stat` if you need a hint for a title.
+
+If the user says "commit", "commit everything", or "commit the changes", make one commit per top-level directory of the changed paths. Do not analyze logical grouping beyond that. If the user names a scope, follow it exactly.
+
+Commit with explicit paths so the existing index stays untouched:
+
+```text
+git commit -m "chore: add agents skills" -- agents/
+```
+
+Skip `git diff --check` and staged-diff review unless the commit is under ten files.
+
+## Titles
+
+One line, lowercase, imperative, no body, no trailers, no period. Type is one of `feat`, `fix`, `refactor`, `chore`, `docs`, `test`, `style`, `perf`, `build`, `ci`, `revert`. Add a scope only if it helps.
 
 ```text
 fix: preserve playback resume after source fallback
 ```
-
-Use a standard type such as `feat`, `fix`, `refactor`, `chore`, `docs`, `test`, `style`, `perf`, `build`, `ci`, or `revert`. Add a short scope only when it improves clarity. Do not add a period, body, trailers, or generated explanation.
-
-Before each commit, inspect the staged diff and run `git diff --check` when practical. Make separate commits for separate logical changes, but do not split files with hunk staging.
-
-A commit title must describe a single logical change. If a change joins two unrelated things with "and", split it into one commit per change. When grouping files, check whether each file's change stands alone; if a file's change is only related to another by "and", give it its own commit. Do not amend, push, create a branch, open a pull request, or merge unless the user explicitly requests that action.
