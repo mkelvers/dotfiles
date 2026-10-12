@@ -1,0 +1,3 @@
+interface:
+  display_name: "Gatekeeper"
+  short_description: "Vet big decisions against the codebase before building"
