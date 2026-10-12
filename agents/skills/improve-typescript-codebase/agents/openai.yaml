@@ -1,4 +1,0 @@
-interface:
-  display_name: "Improve TypeScript Codebase"
-  short_description: "Audit and safely refactor Node.js and TypeScript"
-  default_prompt: "Use $improve-typescript-codebase to audit this repository, prioritize evidence-backed problems, and improve it in verified slices."

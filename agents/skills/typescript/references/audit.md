@@ -1,9 +1,5 @@
----
-name: improve-typescript-codebase
-description: Audit and safely improve established Node.js and TypeScript codebases using repository evidence, static analysis, architecture review, and behavior-preserving refactoring. Use for deep codebase cleanup, technical-debt reduction, dead or redundant code, duplicate logic, dependency cycles, excessive complexity, weak module seams, poor separation of concerns, SOLID/DRY/YAGNI/KISS concerns, TypeScript type-design problems, or requests to raise a repository to a professional maintainability standard.
----
 
-# Improve TypeScript Codebase
+# Auditing and improving a TypeScript codebase
 
 Improve the system, not its cosmetic score. Establish trustworthy baselines, gather evidence with several independent signals, prioritize change hotspots, and refactor in small verified slices. Treat tool output as leads to investigate, never as permission to delete or abstract code.
 
@@ -11,8 +7,7 @@ Improve the system, not its cosmetic score. Establish trustworthy baselines, gat
 
 Read and apply these skills when their concern arises:
 
-- `codebase-design`: judge module depth, seams, locality, leverage, and testability.
-- `improve-codebase-architecture`: survey and present architectural candidates when the user wants discovery before implementation.
+- `architecture`: judge module depth, seams, locality, leverage, and testability, and survey architectural candidates when the user wants discovery before implementation.
 - `diagnosing-bugs`: reproduce and instrument intricate bugs or performance regressions.
 - `tdd`: preserve behavior through red-green-refactor at a trustworthy seam.
 - `code-review`: review the resulting diff against repository standards and the requested scope.
@@ -32,7 +27,7 @@ Record the baseline commands and results. A refactor is not proven safe without 
 
 ## 2. Build an evidence map
 
-Run the cheapest relevant signals first. Read [references/tooling.md](references/tooling.md) for command selection and interpretation.
+Run the cheapest relevant signals first. Read [audit-tooling.md](audit-tooling.md) for command selection and interpretation.
 
 Collect evidence for:
 
@@ -56,7 +51,7 @@ Never present raw analyzer output as a final diagnosis.
 
 ## 3. Inspect semantics and architecture
 
-Read [references/principles.md](references/principles.md) before applying named design principles.
+Read [audit-principles.md](audit-principles.md) before applying named design principles.
 
 For every serious candidate:
 

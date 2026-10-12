@@ -1,11 +1,11 @@
 ---
 name: git
-description: "Use only when the user asks to commit, stage, or inspect Git history. Commits fast with lowercase conventional titles, no branch operations."
+description: "Use when the user asks to commit, stage, inspect Git history, or resolve an in-progress merge or rebase conflict. Commits fast with lowercase conventional titles, no branch operations."
 ---
 
 # Git
 
-Commit only when the user asks. Never amend, push, branch, merge, or open a PR unless asked. Never use `reset`, `restore`, `checkout`, `clean`, `stash`, or `git add -p`.
+Commit only when the user asks. Never amend, push, branch, merge, or open a PR unless asked (resolving an in-progress conflict is the exception, see below). Never use `reset`, `restore`, `checkout`, `clean`, `stash`, or `git add -p`.
 
 ## Speed
 
@@ -28,3 +28,13 @@ One line, lowercase, imperative, no body, no trailers, no period. Type is one of
 ```text
 fix: preserve playback resume after source fallback
 ```
+
+## Resolving merge and rebase conflicts
+
+Applies only to a merge or rebase already in progress.
+
+1. Check the current state: git history and the conflicting files.
+2. Find out why each side changed. Read commit messages, PRs, and issues for the original intent.
+3. Resolve each hunk. Keep both intents where possible. Where they clash, pick the one matching the merge's stated goal and note the trade-off. Don't invent new behaviour. Always resolve, never `--abort`.
+4. Run the project's checks: typecheck, then tests, then format. Fix what the merge broke.
+5. Finish. Stage everything and commit. When rebasing, continue until every commit is applied.
