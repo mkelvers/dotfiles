@@ -14,9 +14,9 @@ skills() { # dir skill...
   for s in "$@"; do link "$here/skills/$s" "$dir/$(basename "$s")"; done
 }
 
-skills ~/.claude/skills architecture diagnosing-bugs git playwright-cli typescript unslop workflow
+skills ~/.claude/skills architecture diagnosing-bugs git handoff playwright-cli typescript unslop workflow
 
-skills ~/.codex/skills architecture diagnosing-bugs git playwright-cli typescript unslop workflow
+skills ~/.codex/skills architecture diagnosing-bugs git handoff playwright-cli typescript unslop workflow
 
 skills ~/.config/opencode/skills git typescript
 
