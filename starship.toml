@@ -2,14 +2,14 @@
 
 add_newline = false
 format = '$character$directory$git_branch${custom.git_dirty}'
-palette = 'mono'
+palette = 'tokyonight'
 
-[palettes.mono]
-blue = '#909090'
-cyan = '#c0c0c0'
-green = '#8c8c8c'
-red = '#b86a6a'
-yellow = '#cccccc'
+[palettes.tokyonight]
+blue = '#7aa2f7'
+cyan = '#7dcfff'
+green = '#9ece6a'
+red = '#f7768e'
+yellow = '#e0af68'
 
 [character]
 format = '$symbol  '
