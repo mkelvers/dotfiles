@@ -1,4 +1,4 @@
-# Inherit Ghostty's Tokyo Night ANSI palette.
+# Inherit Ghostty's mono-gray ANSI palette.
 if status is-interactive
     set -g fish_color_normal normal
     set -g fish_color_command blue
