@@ -2,14 +2,14 @@
 
 add_newline = false
 format = '$character$directory$git_branch${custom.git_dirty}'
-palette = 'tokyonight'
+palette = 'mono'
 
-[palettes.tokyonight]
-blue = '#7AA2F7'
-cyan = '#7DCFFF'
-green = '#9ECE6A'
-red = '#F7768E'
-yellow = '#E0AF68'
+[palettes.mono]
+blue = '#909090'
+cyan = '#c0c0c0'
+green = '#8c8c8c'
+red = '#b86a6a'
+yellow = '#cccccc'
 
 [character]
 format = '$symbol  '
@@ -25,7 +25,7 @@ truncate_to_repo = false
 read_only = ''
 
 [git_branch]
-format = '[git:\(](bold fg:blue)[$branch](fg:red)[\)](fg:blue) '
+format = '[git:\(](bold fg:blue)[$branch](fg:green)[\)](fg:blue) '
 
 [custom.git_dirty]
 when = 'test -n "$(git status --porcelain --ignore-submodules=dirty 2>/dev/null)"'
