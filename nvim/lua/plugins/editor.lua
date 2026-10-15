@@ -239,10 +239,6 @@ return {
         opts.servers[server] = { enabled = false }
       end
       opts.servers.jsonls = {
-        filetypes = {
-          "json",
-          "jsonc",
-        },
         settings = {
           json = {
             schemas = require("schemastore").json.schemas(),
@@ -283,8 +279,6 @@ return {
           },
         },
       })
-
-      opts.servers.vue_ls = vim.tbl_deep_extend("force", opts.servers.vue_ls or {}, {})
     end,
   },
 
