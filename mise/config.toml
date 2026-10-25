@@ -1,7 +1,6 @@
 [tools]
 bun = "latest"
 docker-cli = "latest"
-erlang = "latest"
 fzf = "latest"
 gh = "latest"
 go = "latest"
@@ -14,9 +13,6 @@ opencode = "latest"
 ripgrep = "latest"
 starship = "latest"
 zoxide = "latest"
-elixir = "latest"
-elixir-ls = { version = "latest", symlink_bins = "true" }
-ruby = "latest"
 postgres = "latest"
 rust = "1.98.0"
 prettier = "latest"
