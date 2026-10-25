@@ -9,15 +9,22 @@ link() { # target link
   ln -sfn "$1" "$2"
 }
 
-skills() { # dir skill...
+# Link every skill in skills/ into dir, or only the named ones if given.
+skills() { # dir [skill...]
   dir=$1; shift
-  for s in "$@"; do link "$here/skills/$s" "$dir/$(basename "$s")"; done
+  if [ $# -eq 0 ]; then
+    for p in "$here"/skills/*/; do set -- "$@" "$(basename "$p")"; done
+  fi
+  for s in "$@"; do link "$here/skills/$s" "$dir/$s"; done
+  # Drop links into skills/ whose skill was deleted.
+  for l in "$dir"/*; do
+    [ -L "$l" ] && [ ! -e "$l" ] && case "$(readlink "$l")" in "$here"/skills/*) rm "$l";; esac
+  done
+  return 0
 }
 
-skills ~/.claude/skills architecture diagnosing-bugs git handoff playwright-cli typescript unslop workflow
-
-skills ~/.codex/skills architecture diagnosing-bugs git handoff playwright-cli typescript unslop workflow
-
+skills ~/.claude/skills
+skills ~/.codex/skills
 skills ~/.config/opencode/skills git typescript
 
 link "$here/AGENTS.md" ~/.claude/CLAUDE.md
