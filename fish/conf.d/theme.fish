@@ -1,7 +1,7 @@
-# Inherit Ghostty's TokyoNight Night ANSI palette.
+# Inherit the ANSI palette from Ghostty (VGA colors).
 if status is-interactive
     set -g fish_color_normal normal
-    set -g fish_color_command blue
+    set -g fish_color_command brgreen
     set -g fish_color_param normal
     set -g fish_color_quote green
     set -g fish_color_redirection cyan
