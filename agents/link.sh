@@ -25,7 +25,10 @@ skills() { # dir [skill...]
 
 skills ~/.claude/skills
 skills ~/.codex/skills
-skills ~/.config/opencode/skills git typescript
+skills ~/.config/opencode/skills typescript work unslop
 
 link "$here/AGENTS.md" ~/.claude/CLAUDE.md
 link "$here/AGENTS.md" ~/.codex/AGENTS.md
+
+# Reapply portable skill preferences without replacing machine-local Codex settings.
+python3 "$here/configure-codex.py" "$HOME/.codex/config.toml" "$HOME/.codex/skills/.system"

@@ -7,9 +7,9 @@ Improve the system, not its cosmetic score. Establish trustworthy baselines, gat
 
 Read and apply these skills when their concern arises:
 
-- `architecture`: judge module depth, seams, locality, leverage, and testability, and survey architectural candidates when the user wants discovery before implementation.
 - `diagnosing-bugs`: reproduce and instrument intricate bugs or performance regressions.
-- `code-review`: review the resulting diff against repository standards and the requested scope.
+
+Judge module boundaries and testability directly. Review the resulting diff against repository standards and the requested scope.
 
 Do not invoke every skill mechanically. Select the smallest set that matches the evidence.
 
