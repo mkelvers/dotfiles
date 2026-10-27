@@ -1,6 +1,6 @@
 ---
 name: design
-description: Interface design and motion craft for web and mobile UI. Covers Emil Kowalski's design engineering (polish, easing, timing, springs, component details), Apple's fluid-interface principles, building, reviewing, auditing and speeding up animations, naming effects, stress-testing UI with worst-case data, native feel on phones, React Native and Expo motion, Swift, Sonner toasts, UI library choice, and UI prototypes. Use for any task that builds, restyles, reviews or animates UI, including "make it look better", "polish this", "add motion", "why is this animation janky", or "review my UI".
+description: Trigger when the task involves building, restyling, reviewing, or animating a user interface, including requests to polish UI, add motion, fix animation performance, or review accessibility.
 ---
 
 # Design

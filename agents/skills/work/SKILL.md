@@ -5,8 +5,8 @@ description: Trigger when the user says 'work'.
 
 # Work
 
-Select one mode per request and read its reference. If no mode is specified, ask which one to use.
+Select the requested skill and read its SKILL.md. If none is specified, ask which skill to use.
 
-| Mode | Reference |
+| Skill | Reference |
 | --- | --- |
-| Learn | [references/learn.md](references/learn.md) |
+| Learn | [references/learn/SKILL.md](references/learn/SKILL.md) |

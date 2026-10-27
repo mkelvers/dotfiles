@@ -1,3 +1,8 @@
+---
+name: learn
+description: Trigger when the user asks a question that indicates they do not understand something.
+---
+
 # Learn
 
 The user needs help understanding an explanation, implementation, or decision. Use the current conversation and code to teach the underlying concepts. The aim is independent understanding, not agreement with your answer.

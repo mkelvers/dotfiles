@@ -1,6 +1,6 @@
 ---
 name: unslop
-description: Cut AI tells from any writing. Must always apply.
+description: Always trigger whenever the AI writes a response to the user.
 ---
 
 # Unslop

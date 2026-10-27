@@ -1,10 +1,6 @@
 ---
 name: typescript
-description: >
-  Write, refactor, review, and audit TypeScript. Use for application code,
-  packages, SDKs, APIs, services, and workers, and for cleaning up an existing
-  Node.js or TypeScript repo: dead or duplicate code, dependency cycles,
-  excessive complexity, weak seams, type-design problems.
+description: Trigger when writing, refactoring, reviewing, auditing, or cleaning up TypeScript code or a Node.js or TypeScript repository.
 ---
 
 # TypeScript
