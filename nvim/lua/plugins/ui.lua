@@ -1,24 +1,14 @@
 return {
   {
-    "rose-pine/neovim",
-    name = "rose-pine",
+    "folke/tokyonight.nvim",
     lazy = false,
     priority = 1000,
     opts = {
-      variant = "moon",
-      styles = {
-        italic = false,
-        transparency = true,
-      },
-      highlight_groups = {
-        NormalFloat = {
-          bg = "NONE",
-        },
-      },
+      style = "night",
+      transparent = false,
     },
   },
   -- Unused colorschemes LazyVim installs by default.
-  { "folke/tokyonight.nvim", enabled = false },
   { "catppuccin/nvim", name = "catppuccin", enabled = false },
 
   -- Plugins LazyVim installs that I don't use.
