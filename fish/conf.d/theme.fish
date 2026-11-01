@@ -1,4 +1,4 @@
-# Inherit the ANSI palette from Ghostty (VGA colors).
+# Inherit the terminal's Tokyo Night ANSI palette.
 if status is-interactive
     set -g fish_color_normal normal
     set -g fish_color_command brgreen
