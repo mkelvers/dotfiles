@@ -8,6 +8,7 @@ return {
       transparent = false,
     },
   },
+  { "projekt0n/github-nvim-theme", name = "github-nvim-theme", lazy = true },
   -- Unused colorschemes LazyVim installs by default.
   { "catppuccin/nvim", name = "catppuccin", enabled = false },
 
