@@ -1,57 +1,47 @@
 ---
 name: design
-description: Trigger when the task involves building, restyling, reviewing, or animating a user interface, including requests to polish UI, add motion, fix animation performance, or review accessibility.
+description: Builds, restyles, and reviews web UI and its motion. Use when creating or polishing an interface, adding or reviewing animation, fixing janky animation, making a web app feel native on a phone, or reviewing accessibility.
 ---
 
 # Design
 
-One skill, many references. Read this file, pick the reference that matches the task, read it in full, then work. Several tasks need two or three. Most UI work needs `emil-design-eng` first.
+Start with `references/emil-design-eng.md` for any UI task. Add the other references below only when the task matches, and read each one in full.
 
-Sources, merged here unchanged except that each reference lost its frontmatter and "Initial Response" greeting, and sibling-file names were updated:
+The project's stack and tokens win. Match its framework, CSS conventions, and existing easing tokens before adding new ones. Change the smallest set of properties that fixes the problem, then check the result in a browser, including slow motion and reduced motion for anything animated.
 
-- Emil Kowalski's skills, https://github.com/emilkowalski/skills (MIT, `LICENSE`). These references still name each other by their old skill names. The table maps those names to files.
-- `frontend-design` from https://github.com/anthropics/skills (Apache-2.0, `LICENSE-frontend-design.txt`).
-- Web Interface Guidelines from https://github.com/vercel-labs/web-interface-guidelines (MIT, `LICENSE-vercel.txt`). The original skill fetched the rules on every run. This copy is a snapshot from 2026-10-25, so it works offline and goes stale.
+## Rules
 
-## Pick the reference
-
-| Task | Read |
-| --- | --- |
-| Build or restyle any UI, review UI code, general polish | `references/emil-design-eng.md` |
-| New UI or a redesign where the look should be distinctive: aesthetic direction, typography, palette, layout | `references/frontend-design.md` |
-| Review UI code for accessibility, forms, focus, semantics and other web rules, reported as `file:line` | `references/web-interface-guidelines.md` |
-| Gestures, springs, drag, sheets, momentum, interruptible motion, translucency, typography, reduced motion | `references/apple-design.md` |
-| Build an animation from scratch | `references/animate.md`, then `references/animate-recipes.md` |
-| Review animation code or a diff | `references/review-animations.md`, then `references/review-animations-standards.md` |
-| Audit all motion in a codebase and plan fixes | `references/improve-animations.md`, `references/improve-animations-audit.md`, `references/improve-animations-plan-template.md` |
-| Find places that should animate, and places that shouldn't | `references/find-animation-opportunities.md` |
-| Janky or dropped frames, choosing which property to animate, `will-change` | `references/animation-performance.md`, `references/performance-cheatsheet.md` |
-| "What is that effect called?" | `references/animation-vocabulary.md` |
-| Stress-test a screen with worst-case data | `references/break-ui.md`, then `references/break-ui-catalog.md` |
-| Web app that should feel native on a phone | `references/mobile-native.md` |
-| React Native or Expo motion, gestures, haptics | `references/animate-expo.md`, then `references/animate-expo-recipes.md` |
-| Toasts with Sonner | `references/ask-sonner.md`, then `references/ask-sonner-api.md` |
-| Choosing a UI library or component package | `references/pick-ui-library.md` |
-| Several versions of a UI piece behind a switcher | `references/prototype.md`, then `references/prototype-picker.md` |
-| Swift code | `references/write-swift.md` |
-
-## Rules that apply to every UI task
-
-These come from `emil-design-eng`. They are the ones agents break most. The reference has the reasoning.
+Agents break these most often. `emil-design-eng.md` has the reasoning.
 
 - Decide first whether it should animate. Anything used 100+ times a day, and anything triggered by keyboard, gets no animation.
-- Enter and exit use ease-out. Never ease-in on UI. Use custom curves, not the CSS keywords: `cubic-bezier(0.23, 1, 0.32, 1)` for interactions, `cubic-bezier(0.77, 0, 0.175, 1)` for on-screen movement, `cubic-bezier(0.32, 0.72, 0, 1)` for drawers.
-- UI motion stays under 300ms. Press feedback is 100 to 160ms. Exits are faster than entrances.
+- Enter and exit use ease-out, never ease-in. Use custom curves, not CSS keywords: `cubic-bezier(0.23, 1, 0.32, 1)` for interactions, `cubic-bezier(0.77, 0, 0.175, 1)` for on-screen movement, `cubic-bezier(0.32, 0.72, 0, 1)` for drawers.
+- Keep UI motion under 300ms, press feedback at 100 to 160ms, and exits faster than entrances.
 - Animate `transform` and `opacity` only. Never `transition: all`.
-- Pressable elements get `scale(0.97)` on `:active`.
-- Never start from `scale(0)`. Start from 0.9 to 0.95 with opacity 0.
+- Pressable elements get `scale(0.97)` on `:active`. Nothing starts from `scale(0)`; start at 0.9 to 0.95 with opacity 0.
 - Popovers scale from their trigger. Modals stay centered.
-- Use CSS transitions, not keyframes, for anything that can be triggered rapidly. Keyframes restart from zero.
+- Use CSS transitions, not keyframes, for anything that can retrigger quickly. Keyframes restart from zero.
 - Gate hover effects behind `@media (hover: hover) and (pointer: fine)`.
-- Support `prefers-reduced-motion`: drop movement, keep opacity and color changes.
+- Honor `prefers-reduced-motion`: drop movement, keep opacity and color changes.
 - Stagger entrances by 30 to 80ms per item.
-- When reviewing UI code, report findings as one markdown table with Before, After and Why columns.
+- Report UI code review findings as one table with Before, After, and Why columns.
 
-## Working in a project
+## References
 
-The project's stack and tokens win. Match its framework, its utility classes or CSS conventions, and its existing easing tokens before adding new ones. Read the target file first, change the smallest set of properties that fixes the problem, then look at the result in a browser. Check the slow-motion and reduced-motion cases for anything animated.
+All files are in `references/`.
+
+- `frontend-design.md`: a distinctive look for a new UI or redesign (direction, typography, palette, layout).
+- `web-interface-guidelines.md`: accessibility, forms, focus, and semantics review, reported as `file:line`.
+- `apple-design.md`: gestures, springs, drag, sheets, momentum, and interruptible motion.
+- `animate.md`, then `animate-recipes.md`: build an animation from scratch.
+- `review-animations.md`, then `review-animations-standards.md`: review animation code or a diff.
+- `improve-animations.md`, `improve-animations-audit.md`, `improve-animations-plan-template.md`: audit all motion in a codebase and plan fixes.
+- `find-animation-opportunities.md`: find places that should animate and places that shouldn't.
+- `animation-performance.md`, `performance-cheatsheet.md`: dropped frames, choosing which property to animate, `will-change`.
+- `animation-vocabulary.md`: names for effects.
+- `break-ui.md`, then `break-ui-catalog.md`: stress-test a screen with worst-case data.
+- `mobile-native.md`: make a web app feel native on a phone.
+- `prototype.md`, then `prototype-picker.md`: build several versions of a UI piece behind a switcher.
+
+## Sources
+
+Merged from Emil Kowalski's skills (MIT, `LICENSE`), `frontend-design` from anthropics/skills (Apache-2.0, `LICENSE-frontend-design.txt`), and Vercel's Web Interface Guidelines (MIT, `LICENSE-vercel.txt`, snapshot from 2026-10-25). Some references still name each other by their old skill names, such as `animate` or `review-animations`. Each name matches the file of the same name above.
