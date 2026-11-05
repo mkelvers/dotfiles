@@ -263,7 +263,8 @@ return {
         settings = {
           vtsls = {
             typescript = {
-              globalTsdk = vim.fn.stdpath("data") .. "/mason/packages/typescript-language-server/node_modules/typescript/lib",
+              globalTsdk = vim.fn.stdpath("data")
+                .. "/mason/packages/typescript-language-server/node_modules/typescript/lib",
             },
             tsserver = {
               globalPlugins = {

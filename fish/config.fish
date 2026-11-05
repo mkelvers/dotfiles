@@ -1,5 +1,6 @@
 set -g fish_greeting
 
+
 fish_add_path $HOME/.cargo/bin
 mise activate fish | source
 
