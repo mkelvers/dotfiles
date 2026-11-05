@@ -18,8 +18,7 @@ truncation_symbol = '…/'
 read_only = ' '
 
 [git_branch]
-symbol = ' '
-format = '[on](fg:#6e6a86) [\(](bold fg:#31748f)[$symbol$branch](bold fg:#eb6f92)[\)](bold fg:#31748f) '
+format = '[on](fg:#6e6a86) [\(](bold fg:#31748f)[$branch](bold fg:#eb6f92)[\)](bold fg:#31748f) '
 
 [custom.dirty]
 command = 'echo ✗'
