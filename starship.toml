@@ -1,27 +1,31 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-add_newline = false
-format = '$character$directory$git_branch${custom.git_dirty}'
-# Use Tokyo Night's ANSI palette from the terminal.
+add_newline = true
+format = '$character$directory$git_branch${custom.dirty}$cmd_duration'
 
 [character]
 format = '$symbol  '
-success_symbol = '[➜](bold fg:bright-green)'
-error_symbol = '[➜](bold fg:bright-red)'
-vimcmd_symbol = '[➜](bold fg:bright-blue)'
+success_symbol = '[󰅂](bold fg:#ebbcba)'
+error_symbol = '[󰅂](bold fg:#eb6f92)'
+vimcmd_symbol = '[󰅂](bold fg:#c4a7e7)'
 
 [directory]
-style = 'fg:bright-cyan'
-format = '[$path]($style) '
-truncation_length = 1
-truncate_to_repo = false
-read_only = ''
+style = 'bold fg:#e0def4'
+format = '[$path]($style)[$read_only](fg:#eb6f92) '
+truncation_length = 2
+truncate_to_repo = true
+truncation_symbol = '…/'
+read_only = ' '
 
 [git_branch]
-format = '[git:\(](bold fg:bright-blue)[$branch](fg:bright-green)[\)](fg:bright-blue) '
+symbol = ' '
+format = '[on](fg:#6e6a86) [\(](bold fg:#31748f)[$symbol$branch](bold fg:#eb6f92)[\)](bold fg:#31748f) '
 
-[custom.git_dirty]
-when = 'test -n "$(git status --porcelain --ignore-submodules=dirty 2>/dev/null)"'
-require_repo = true
-shell = ['sh']
-format = '[✗](fg:bright-yellow) '
+[custom.dirty]
+command = 'echo ✗'
+when = 'test -n "$(git status --porcelain 2>/dev/null)"'
+format = '[$output](bold fg:#f6c177) '
+
+[cmd_duration]
+min_time = 3000
+format = '[took $duration](fg:#6e6a86) '
