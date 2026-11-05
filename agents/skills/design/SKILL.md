@@ -30,6 +30,8 @@ Agents break these most often. `emil-design-eng.md` has the reasoning.
 All files are in `references/`.
 
 - `frontend-design.md`: a distinctive look for a new UI or redesign (direction, typography, palette, layout).
+- `design-principles.md`: visual hierarchy, accessibility, composition, consistency, and tokens when designing or reviewing a component or system.
+- `design-craft.md`: judging good against poor design. Hierarchy, typography, usability heuristics, laws of UX, emotion, deceptive patterns, and a screen review checklist, each tied to a named source.
 - `web-interface-guidelines.md`: accessibility, forms, focus, and semantics review, reported as `file:line`.
 - `apple-design.md`: gestures, springs, drag, sheets, momentum, and interruptible motion.
 - `animate.md`, then `animate-recipes.md`: build an animation from scratch.
@@ -44,4 +46,4 @@ All files are in `references/`.
 
 ## Sources
 
-Merged from Emil Kowalski's skills (MIT, `LICENSE`), `frontend-design` from anthropics/skills (Apache-2.0, `LICENSE-frontend-design.txt`), and Vercel's Web Interface Guidelines (MIT, `LICENSE-vercel.txt`, snapshot from 2026-10-25). Some references still name each other by their old skill names, such as `animate` or `review-animations`. Each name matches the file of the same name above.
+Merged from Emil Kowalski's skills (MIT, `LICENSE`), `frontend-design` from anthropics/skills (Apache-2.0, `LICENSE-frontend-design.txt`), and Vercel's Web Interface Guidelines (MIT, `LICENSE-vercel.txt`, snapshot from 2026-10-25). `design-principles.md` is reworked from the HeroUI v3 design principles page. Some references still name each other by their old skill names, such as `animate` or `review-animations`. Each name matches the file of the same name above.
