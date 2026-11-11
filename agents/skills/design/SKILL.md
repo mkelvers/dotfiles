@@ -5,9 +5,20 @@ description: Builds, restyles, and reviews web UI and its motion. Use when creat
 
 # Design
 
-Start with `references/emil-design-eng.md` for any UI task. Add the other references below only when the task matches, and read each one in full.
+For any new page, landing page, hero, or redesign, start with `references/quiet-ui.md`. It sets how to find the page's intent and make it obvious to the user, and wins over `frontend-design.md` where they disagree. Start with `references/emil-design-eng.md` for any other UI task. Add the other references below only when the task matches, and read each one in full.
 
 The project's stack and tokens win. Match its framework, CSS conventions, and existing easing tokens before adding new ones. Change the smallest set of properties that fixes the problem, then check the result in a browser, including slow motion and reduced motion for anything animated.
+
+## Intent
+
+`quiet-ui.md` has the reasoning, the per-site-type structures, and the questions to ask.
+
+- Before designing a page, understand what it's for. Ask about whatever the request leaves open, the way a designer would in a first meeting. Don't guess from the codebase.
+- Open the matching screenshots in `references/images/` before designing. If none match, ask for some.
+- Follow the category's conventions. E-commerce looks like e-commerce. Novelty goes into visuals, not into where things are.
+- One primary action per screen, and it is the most prominent element. Everything else is visibly secondary.
+- A first-time visitor knows where they are, what they can do, and what to do next within five seconds.
+- Remove competing asks (popups, carousels, equal-weight promos), not content.
 
 ## Rules
 
@@ -29,7 +40,9 @@ Agents break these most often. `emil-design-eng.md` has the reasoning.
 
 All files are in `references/`.
 
-- `frontend-design.md`: a distinctive look for a new UI or redesign (direction, typography, palette, layout).
+- `quiet-ui.md`: intentional UI. Understanding the intent first, one primary action per screen, familiar structure, review checklist. Read first for new pages.
+- `images/`: screenshots the user likes, indexed in `images/README.md` with the lesson each teaches. Open the matching ones before designing.
+- `frontend-design.md`: a distinctive look for a new UI or redesign (direction, typography, palette, layout). `quiet-ui.md` overrides it where they conflict.
 - `design-principles.md`: visual hierarchy, accessibility, composition, consistency, and tokens when designing or reviewing a component or system.
 - `design-craft.md`: judging good against poor design. Hierarchy, typography, usability heuristics, laws of UX, emotion, deceptive patterns, and a screen review checklist, each tied to a named source.
 - `web-interface-guidelines.md`: accessibility, forms, focus, and semantics review, reported as `file:line`.
