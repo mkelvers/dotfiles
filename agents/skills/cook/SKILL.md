@@ -9,8 +9,6 @@ Give your agent a target, a bar and time, then let it cook.
 
 This skill runs the Cook Loop: one intake, then a long autonomous loop of build, render, compare, critique and fix until the work holds up next to the references. It is made for runs of 10 to 40 hours or more. The references carry the look. The brief sets the bar, the rules and the time.
 
-Optional companions: /unlazy for effort and completion discipline (the Depth Tree), and any goal, loop or long-run mode the harness offers. Cook works without them.
-
 ## State files
 
 All run state lives in `cook/` at the project root. These files are your memory across context resets and the handoff to any other agent.

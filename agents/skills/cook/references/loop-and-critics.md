@@ -19,8 +19,6 @@ In this order:
 
 Depth over breadth. Keep refining the same shot, scene or house until it looks exceptional before expanding. A small exceptional level beats a large mediocre one. Once all parts exist, the remaining time goes into refinement and polish, not into stopping.
 
-A big focus can be split the /unlazy way (the Depth Tree): subtasks, then their subtasks, and every leaf gets the effort the whole task would normally get. Optional.
-
 A sensible round length is 30 to 90 minutes: long enough for a real change, short enough that the user sees progress when they check in.
 
 ## Parallel subagents

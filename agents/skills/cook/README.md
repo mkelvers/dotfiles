@@ -100,7 +100,6 @@ All demos: [leonlin.de/demos](https://leonlin.de/demos)
 
 ## Works well with
 
-- [unlazy](https://github.com/Leonxlnx/unlazy) for effort and completion discipline. Cook sets the target and the bar, unlazy makes sure the work behind it gets done.
 - Any goal, loop or long-run mode your agent offers. Cook works without them.
 
 ## License
