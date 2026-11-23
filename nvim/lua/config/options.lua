@@ -1,5 +1,6 @@
 vim.opt.commentstring = "# %s"
 vim.g.lazyvim_ts_lsp = "vtsls"
+vim.g.lazyvim_prettier_needs_config = true
 
 vim.opt.list = false
 vim.opt.wrap = true

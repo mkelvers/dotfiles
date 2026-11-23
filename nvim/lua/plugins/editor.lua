@@ -266,18 +266,17 @@ return {
               globalTsdk = vim.fn.stdpath("data")
                 .. "/mason/packages/typescript-language-server/node_modules/typescript/lib",
             },
-            tsserver = {
-              globalPlugins = {
-                {
-                  name = "@vue/typescript-plugin",
-                  location = LazyVim.get_pkg_path("vue-language-server", "/node_modules/@vue/language-server"),
-                  languages = { "vue" },
-                  configNamespace = "typescript",
-                  enableForWorkspaceTypeScriptVersions = true,
-                },
-              },
-            },
           },
+        },
+      })
+
+      LazyVim.extend(opts.servers.vtsls, "settings.vtsls.tsserver.globalPlugins", {
+        {
+          name = "@vue/typescript-plugin",
+          location = LazyVim.get_pkg_path("vue-language-server", "/node_modules/@vue/language-server"),
+          languages = { "vue" },
+          configNamespace = "typescript",
+          enableForWorkspaceTypeScriptVersions = true,
         },
       })
     end,
