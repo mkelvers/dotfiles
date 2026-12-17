@@ -15,3 +15,6 @@ if status is-interactive
 end
 
 fish_add_path $HOME/.local/bin
+
+# opencode
+fish_add_path /Users/mkelvers/.opencode/bin
