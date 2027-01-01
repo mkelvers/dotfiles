@@ -37,7 +37,6 @@ return {
           "typescript",
           "typescriptreact",
           "typescript.tsx",
-          "vue",
         },
         settings = {
           vtsls = {
@@ -57,7 +56,6 @@ return {
       opts.ensure_installed = opts.ensure_installed or {}
       vim.list_extend(opts.ensure_installed, {
         "jsonls",
-        "vue_ls",
         "vtsls",
       })
     end,
