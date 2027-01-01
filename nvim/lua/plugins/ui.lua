@@ -97,6 +97,18 @@ return {
       notify = {
         enabled = false,
       },
+      views = {
+        cmdline_popup = {
+          position = {
+            row = "30%",
+            col = "50%",
+          },
+          border = {
+            style = "none",
+            padding = { 0, 1 },
+          },
+        },
+      },
     },
   },
 }
