@@ -123,6 +123,21 @@ function M.format_match(item, picker)
   return row
 end
 
+-- Put a chevron beside folders. Files get the same space, so names line up.
+function M.format_tree(item, picker)
+  local row = Snacks.picker.format.file(item, picker)
+  local chevron = item.open and " " or " "
+  local after_indent = item.parent and 2 or 1
+
+  table.insert(row, after_indent, {
+    item.dir and chevron or "  ",
+    "SnacksPickerDir",
+    virtual = true,
+  })
+
+  return row
+end
+
 -- The preview is titled with the file name only, so give it the whole path.
 function M.title_with_path(item)
   item.title = item.file
