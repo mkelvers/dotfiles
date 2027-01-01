@@ -88,7 +88,6 @@ return {
           explorer = {
             focus = "list",
             layout = "sidebar",
-            format = picker.format_tree,
             actions = {
               toggle_hidden_all = toggle_hidden_all,
             },

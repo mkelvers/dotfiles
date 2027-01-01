@@ -123,28 +123,6 @@ function M.format_match(item, picker)
   return row
 end
 
--- Put a chevron after folder names, pointing down when they are open.
-function M.format_tree(item, picker)
-  local row = Snacks.picker.format.file(item, picker)
-
-  if not item.dir then
-    return row
-  end
-
-  for index, part in ipairs(row) do
-    if part.field == "file" then
-      table.insert(row, index + 1, {
-        item.open and " " or " ",
-        "SnacksPickerComment",
-        virtual = true,
-      })
-      break
-    end
-  end
-
-  return row
-end
-
 -- The preview is titled with the file name only, so give it the whole path.
 function M.title_with_path(item)
   item.title = item.file
