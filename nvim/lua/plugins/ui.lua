@@ -111,4 +111,20 @@ return {
       },
     },
   },
+
+  {
+    "folke/which-key.nvim",
+    opts = {
+      icons = {
+        mappings = false,
+        separator = "",
+        group = "",
+      },
+      win = {
+        border = "solid",
+        title = false,
+      },
+      show_help = false,
+    },
+  },
 }
