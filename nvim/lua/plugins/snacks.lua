@@ -12,6 +12,11 @@ local list = {
   layout = "list",
 }
 
+local grep = {
+  format = picker.format_match,
+  transform = picker.title_with_path,
+}
+
 return {
   {
     "folke/snacks.nvim",
@@ -65,6 +70,10 @@ return {
           files = list,
           git_files = list,
           recent = list,
+
+          git_grep = grep,
+          grep = grep,
+          grep_word = grep,
 
           explorer = {
             focus = "list",
