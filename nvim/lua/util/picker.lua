@@ -123,19 +123,23 @@ function M.format_match(item, picker)
   return row
 end
 
--- Put a chevron on the right of folders, pointing down when they are open.
+-- Put a chevron after folder names, pointing down when they are open.
 function M.format_tree(item, picker)
   local row = Snacks.picker.format.file(item, picker)
 
-  if item.dir then
-    table.insert(row, 1, {
-      col = 0,
-      virt_text = {
-        { item.open and " " or " ", "SnacksPickerComment" },
-      },
-      virt_text_pos = "right_align",
-      hl_mode = "combine",
-    })
+  if not item.dir then
+    return row
+  end
+
+  for index, part in ipairs(row) do
+    if part.field == "file" then
+      table.insert(row, index + 1, {
+        item.open and " " or " ",
+        "SnacksPickerComment",
+        virtual = true,
+      })
+      break
+    end
   end
 
   return row
