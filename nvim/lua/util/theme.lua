@@ -81,6 +81,14 @@ M.highlights = {
   BlinkCmpLabelMatch = { fg = "iris" },
   BlinkCmpSignatureHelp = { fg = "text", bg = "overlay" },
   BlinkCmpSignatureHelpBorder = { fg = "overlay", bg = "overlay" },
+
+  -- Picker
+  SnacksPickerDir = { fg = "muted" },
+  SnacksPickerDirectory = { fg = "text" },
+  SnacksPickerFile = { fg = "text" },
+  SnacksPickerListCursorLine = { bg = "highlight_high" },
+  SnacksPickerMatch = { fg = "iris" },
+  SnacksPickerTotals = { fg = "muted" },
 }
 
 return M
