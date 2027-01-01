@@ -12,3 +12,5 @@ vim.opt.scrolloff = 6
 vim.opt.sidescroll = 1
 vim.opt.updatetime = 250
 vim.opt.timeoutlen = 400
+-- A full-width line would cut through the background picture.
+vim.opt.cursorlineopt = "number"

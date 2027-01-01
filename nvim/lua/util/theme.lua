@@ -41,6 +41,17 @@ M.highlights = {
   ["@variable.builtin"] = { fg = "iris" },
   ["@variable.member"] = { fg = "bright" },
   ["@variable.parameter"] = { fg = "text" },
+
+  -- Editor
+  CursorLine = { bg = "overlay" },
+  CursorLineNr = { fg = "text" },
+  Directory = { fg = "text" },
+  LspReferenceRead = { bg = "overlay" },
+  LspReferenceText = { bg = "overlay" },
+  LspReferenceWrite = { bg = "overlay" },
+  -- rose-pine fades Visual to 15% unless blend is set.
+  Visual = { bg = "highlight_high", blend = 100 },
+  WinSeparator = { fg = "overlay" },
 }
 
 return M
