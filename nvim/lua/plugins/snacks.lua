@@ -17,6 +17,10 @@ local grep = {
   transform = picker.title_with_path,
 }
 
+local lsp = {
+  format = picker.format_match,
+}
+
 return {
   {
     "folke/snacks.nvim",
@@ -74,6 +78,12 @@ return {
           git_grep = grep,
           grep = grep,
           grep_word = grep,
+
+          lsp_declarations = lsp,
+          lsp_definitions = lsp,
+          lsp_implementations = lsp,
+          lsp_references = lsp,
+          lsp_type_definitions = lsp,
 
           explorer = {
             focus = "list",
