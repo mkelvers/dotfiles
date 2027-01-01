@@ -1,5 +1,13 @@
 local theme = require("util.theme")
 
+local function mode(color)
+  return {
+    a = { fg = color, bg = "NONE" },
+    b = { fg = theme.palette.subtle, bg = "NONE" },
+    c = { fg = theme.palette.muted, bg = "NONE" },
+  }
+end
+
 return {
   {
     "rose-pine/neovim",
@@ -33,10 +41,22 @@ return {
           component_separators = "",
           section_separators = "",
           globalstatus = true,
-          theme = "auto",
+          theme = {
+            normal = mode(theme.palette.iris),
+            insert = mode(theme.palette.leaf),
+            visual = mode(theme.palette.gold),
+            replace = mode(theme.palette.love),
+            command = mode(theme.palette.rose),
+            inactive = mode(theme.palette.muted),
+          },
         },
         sections = {
-          lualine_a = { "mode" },
+          lualine_a = {
+            {
+              "mode",
+              fmt = string.lower,
+            },
+          },
           lualine_b = {
             {
               "filename",
@@ -44,7 +64,7 @@ return {
               symbols = {
                 modified = " [+]",
                 readonly = " [-]",
-                unnamed = "[No Name]",
+                unnamed = "",
                 newfile = "[New]",
               },
             },
@@ -52,7 +72,12 @@ return {
           lualine_c = {},
           lualine_x = {},
           lualine_y = {},
-          lualine_z = { "location" },
+          lualine_z = {
+            {
+              "location",
+              color = { fg = theme.palette.muted },
+            },
+          },
         },
         inactive_sections = {
           lualine_a = {},
