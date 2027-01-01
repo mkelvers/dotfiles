@@ -26,4 +26,21 @@ M.palette = {
   highlight_high = "#2b3050",
 }
 
+M.highlights = {
+  -- Code
+  Boolean = { fg = "pink" },
+  Comment = { fg = "comment" },
+  Number = { fg = "pink" },
+  ["@constant.builtin"] = { fg = "pink" },
+  ["@constant.macro"] = { fg = "rose" },
+  ["@function.builtin"] = { fg = "rose" },
+  ["@function.method.call"] = { fg = "rose" },
+  ["@lsp.type.macro"] = { fg = "rose" },
+  ["@parameter"] = { fg = "text" },
+  ["@property"] = { fg = "bright" },
+  ["@variable.builtin"] = { fg = "iris" },
+  ["@variable.member"] = { fg = "bright" },
+  ["@variable.parameter"] = { fg = "text" },
+}
+
 return M

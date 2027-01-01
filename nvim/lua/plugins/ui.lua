@@ -21,6 +21,7 @@ return {
         git_add = "leaf",
         git_change = "gold",
       },
+      highlight_groups = theme.highlights,
     },
   },
 
