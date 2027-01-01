@@ -123,17 +123,20 @@ function M.format_match(item, picker)
   return row
 end
 
--- Put a chevron beside folders. Files get the same space, so names line up.
+-- Put a chevron on the right of folders, pointing down when they are open.
 function M.format_tree(item, picker)
   local row = Snacks.picker.format.file(item, picker)
-  local chevron = item.open and " " or " "
-  local after_indent = item.parent and 2 or 1
 
-  table.insert(row, after_indent, {
-    item.dir and chevron or "  ",
-    "SnacksPickerDir",
-    virtual = true,
-  })
+  if item.dir then
+    table.insert(row, 1, {
+      col = 0,
+      virt_text = {
+        { item.open and " " or " ", "SnacksPickerComment" },
+      },
+      virt_text_pos = "right_align",
+      hl_mode = "combine",
+    })
+  end
 
   return row
 end
