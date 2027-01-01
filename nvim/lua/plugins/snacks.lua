@@ -8,6 +8,10 @@ local function toggle_hidden_all(explorer)
   explorer:find()
 end
 
+local list = {
+  layout = "list",
+}
+
 return {
   {
     "folke/snacks.nvim",
@@ -57,6 +61,11 @@ return {
           },
         },
         sources = {
+          buffers = list,
+          files = list,
+          git_files = list,
+          recent = list,
+
           explorer = {
             focus = "list",
             layout = {
