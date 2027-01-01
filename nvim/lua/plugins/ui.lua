@@ -1,3 +1,5 @@
+local theme = require("util.theme")
+
 return {
   {
     "rose-pine/neovim",
@@ -6,7 +8,19 @@ return {
     priority = 1000,
     opts = {
       variant = "main",
-      styles = { transparency = true },
+      styles = {
+        transparency = true,
+        bold = false,
+        italic = false,
+      },
+      palette = {
+        main = theme.palette,
+      },
+      groups = {
+        border = "overlay",
+        git_add = "leaf",
+        git_change = "gold",
+      },
     },
   },
 
