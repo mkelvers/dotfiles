@@ -1,5 +1,4 @@
 return {
-  -- Keep Snacks for finding, grep, and the filesystem sidebar.
   {
     "folke/snacks.nvim",
     opts = {
