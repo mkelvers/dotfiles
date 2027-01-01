@@ -84,7 +84,7 @@ M.highlights = {
 
   -- Picker
   SnacksPickerDir = { fg = "muted" },
-  SnacksPickerDirectory = { fg = "text" },
+  SnacksPickerDirectory = { fg = "bright" },
   SnacksPickerFile = { fg = "text" },
   SnacksPickerListCursorLine = { bg = "highlight_high" },
   SnacksPickerMatch = { fg = "iris" },
