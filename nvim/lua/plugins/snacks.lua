@@ -68,16 +68,7 @@ return {
 
           explorer = {
             focus = "list",
-            layout = {
-              preset = "sidebar",
-              preview = false,
-              hidden = { "input" },
-              layout = {
-                width = 34,
-                min_width = 34,
-                max_width = 40,
-              },
-            },
+            layout = "sidebar",
             actions = {
               toggle_hidden_all = toggle_hidden_all,
             },

@@ -51,6 +51,40 @@ M.layouts = {
       preview,
     },
   },
+  sidebar = {
+    hidden = { "input", "preview" },
+    layout = {
+      box = "vertical",
+      position = "left",
+      width = 34,
+      min_width = 34,
+      max_width = 40,
+      height = 0,
+      border = "none",
+      backdrop = false,
+      {
+        win = "input",
+        height = 1,
+        border = "solid",
+        title = "{flags}",
+        title_pos = "right",
+      },
+      {
+        win = "list",
+        border = "none",
+        -- Show the background picture, unlike the floating pickers.
+        wo = {
+          winhighlight = "NormalFloat:Normal",
+        },
+      },
+      {
+        win = "preview",
+        height = 0.4,
+        border = "top",
+        title = "{preview}",
+      },
+    },
+  },
 }
 
 return M
