@@ -89,6 +89,7 @@ M.highlights = {
   SnacksPickerListCursorLine = { bg = "highlight_high" },
   SnacksPickerMatch = { fg = "iris" },
   SnacksPickerTotals = { fg = "muted" },
+  SnacksPickerTreeFile = { fg = "subtle" },
 }
 
 return M

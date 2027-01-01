@@ -72,9 +72,9 @@ M.layouts = {
       {
         win = "list",
         border = "none",
-        -- Show the background picture, unlike the floating pickers.
+        -- Show the background picture, and dim files so folders stand out.
         wo = {
-          winhighlight = "NormalFloat:Normal",
+          winhighlight = "NormalFloat:Normal,SnacksPickerFile:SnacksPickerTreeFile",
         },
       },
       {
