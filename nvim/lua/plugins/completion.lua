@@ -20,7 +20,7 @@ return {
         auto_show = true,
         auto_show_delay_ms = 300,
         window = {
-          border = "none",
+          border = "padded",
           scrollbar = false,
         },
       },
@@ -31,7 +31,7 @@ return {
         scrollbar = false,
         draw = {
           padding = {
-            0,
+            1,
             1,
           },
           gap = 1,
@@ -66,7 +66,7 @@ return {
     signature = {
       enabled = true,
       window = {
-        border = "none",
+        border = "padded",
         scrollbar = false,
       },
     },
