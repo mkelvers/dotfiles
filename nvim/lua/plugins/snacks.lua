@@ -1,3 +1,13 @@
+local picker = require("util.picker")
+
+local function toggle_hidden_all(explorer)
+  local show = not explorer.opts.hidden
+  explorer.opts.hidden = show
+  explorer.opts.ignored = show
+  explorer.list:set_target()
+  explorer:find()
+end
+
 return {
   {
     "folke/snacks.nvim",
@@ -15,6 +25,17 @@ return {
         enabled = false,
       },
       picker = {
+        layouts = picker.layouts,
+        layout = {
+          preset = function()
+            return vim.o.columns >= 120 and "panel" or "list"
+          end,
+        },
+        formatters = {
+          file = {
+            filename_first = true,
+          },
+        },
         icons = {
           files = {
             enabled = false,
@@ -26,6 +47,13 @@ return {
             vertical = "  ",
             middle = "  ",
             last = "  ",
+          },
+        },
+        win = {
+          list = {
+            wo = {
+              cursorlineopt = "both",
+            },
           },
         },
         sources = {
@@ -42,13 +70,7 @@ return {
               },
             },
             actions = {
-              toggle_hidden_all = function(picker)
-                local show = not picker.opts.hidden
-                picker.opts.hidden = show
-                picker.opts.ignored = show
-                picker.list:set_target()
-                picker:find()
-              end,
+              toggle_hidden_all = toggle_hidden_all,
             },
             win = {
               list = {
