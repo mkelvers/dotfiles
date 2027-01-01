@@ -52,6 +52,22 @@ M.highlights = {
   -- rose-pine fades Visual to 15% unless blend is set.
   Visual = { bg = "highlight_high", blend = 100 },
   WinSeparator = { fg = "overlay" },
+
+  -- Popups. Borders share the background, so they read as padding.
+  FloatBorder = { fg = "surface", bg = "surface" },
+  FloatTitle = { fg = "muted", bg = "surface" },
+  NormalFloat = { bg = "surface" },
+  NoiceCmdlinePopup = { fg = "text", bg = "surface" },
+  NoiceCmdlinePopupBorder = { fg = "surface", bg = "surface" },
+  NoiceCmdlinePopupTitleInput = { fg = "muted", bg = "surface" },
+  NoiceConfirm = { fg = "text", bg = "surface" },
+  NoiceConfirmBorder = { fg = "surface", bg = "surface" },
+  SnacksInputBorder = { fg = "surface", bg = "surface" },
+  SnacksInputNormal = { fg = "text", bg = "surface" },
+  SnacksInputTitle = { fg = "muted", bg = "surface" },
+  WhichKeyBorder = { fg = "surface", bg = "surface" },
+  WhichKeyDesc = { fg = "text" },
+  WhichKeyGroup = { fg = "subtle" },
 }
 
 return M
