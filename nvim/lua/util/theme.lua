@@ -68,6 +68,19 @@ M.highlights = {
   WhichKeyBorder = { fg = "surface", bg = "surface" },
   WhichKeyDesc = { fg = "text" },
   WhichKeyGroup = { fg = "subtle" },
+
+  -- Completion
+  Pmenu = { fg = "subtle", bg = "surface" },
+  PmenuExtra = { fg = "muted", bg = "surface" },
+  PmenuKind = { fg = "foam", bg = "surface" },
+  PmenuSel = { fg = "bright", bg = "highlight_high" },
+  BlinkCmpDoc = { fg = "text", bg = "overlay" },
+  BlinkCmpDocBorder = { fg = "overlay", bg = "overlay" },
+  BlinkCmpDocSeparator = { fg = "highlight_high", bg = "overlay" },
+  BlinkCmpLabel = { fg = "text" },
+  BlinkCmpLabelMatch = { fg = "iris" },
+  BlinkCmpSignatureHelp = { fg = "text", bg = "overlay" },
+  BlinkCmpSignatureHelpBorder = { fg = "overlay", bg = "overlay" },
 }
 
 return M
