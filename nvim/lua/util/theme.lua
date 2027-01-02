@@ -70,7 +70,7 @@ M.highlights = {
   WhichKeyGroup = { fg = "subtle" },
 
   -- Markdown
-  RenderMarkdownChecked = { fg = "foam", bg = "NONE" },
+  ["@markup.list.checked"] = { fg = "foam", inherit = false },
 
   -- Completion
   Pmenu = { fg = "subtle", bg = "surface" },
