@@ -13,3 +13,6 @@ vim.keymap.set("n", "<leader>fg", function()
     pathspec = project_pathspec,
   }) or Snacks.picker.grep(project_picker)
 end, { desc = "Grep Files (git + untracked)" })
+
+vim.keymap.del("n", "<leader>uz")
+vim.keymap.del({ "n", "x" }, "<leader>gB")

@@ -114,6 +114,14 @@ return {
         "<leader>un",
         false,
       },
+      {
+        "<leader>.",
+        false,
+      },
+      {
+        "<leader>S",
+        false,
+      },
     },
   },
 }
