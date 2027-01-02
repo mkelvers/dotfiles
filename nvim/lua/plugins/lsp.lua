@@ -12,6 +12,12 @@ return {
         enabled = false,
       }
 
+      opts.diagnostics.virtual_text = {
+        current_line = true,
+        prefix = "",
+        spacing = 2,
+      }
+
       opts.servers = opts.servers or {}
       -- Use vtsls; tsgo requires a workspace TypeScript installation.
       for _, server in ipairs({ "tsserver", "ts_ls", "tsgo" }) do
