@@ -113,6 +113,26 @@ return {
   },
 
   {
+    "MeanderingProgrammer/render-markdown.nvim",
+    ft = "markdown",
+    opts = {
+      heading = {
+        sign = false,
+        icons = {},
+        backgrounds = {},
+      },
+      code = {
+        sign = false,
+        language_icon = false,
+        border = "thin",
+      },
+      bullet = {
+        icons = { "·" },
+      },
+    },
+  },
+
+  {
     "folke/which-key.nvim",
     opts = {
       icons = {

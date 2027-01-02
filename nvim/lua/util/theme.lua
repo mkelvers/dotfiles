@@ -69,6 +69,9 @@ M.highlights = {
   WhichKeyDesc = { fg = "text" },
   WhichKeyGroup = { fg = "subtle" },
 
+  -- Markdown
+  RenderMarkdownChecked = { fg = "foam", bg = "NONE" },
+
   -- Completion
   Pmenu = { fg = "subtle", bg = "surface" },
   PmenuExtra = { fg = "muted", bg = "surface" },
